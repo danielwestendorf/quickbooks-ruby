@@ -1,0 +1,77 @@
+<IntuitResponse xmlns="http://schema.intuit.com/finance/v3" time="2026-05-07T10:00:00.000-06:00">
+  <QueryResponse startPosition="1" maxResults="2" totalCount="2">
+    <RecurringTransaction domain="QBO" sparse="false">
+      <Id>9001</Id>
+      <SyncToken>0</SyncToken>
+      <MetaData>
+        <CreateTime>2026-05-01T08:30:00-06:00</CreateTime>
+        <LastUpdatedTime>2026-05-01T08:30:00-06:00</LastUpdatedTime>
+      </MetaData>
+      <Invoice domain="QBO" sparse="false">
+        <Id>101</Id>
+        <SyncToken>0</SyncToken>
+        <DocNumber>REC-INV-1</DocNumber>
+        <TxnDate>2026-05-01</TxnDate>
+        <Line>
+          <Id>1</Id>
+          <LineNum>1</LineNum>
+          <Description>Monthly Support</Description>
+          <Amount>150.00</Amount>
+          <DetailType>SalesItemLineDetail</DetailType>
+          <SalesItemLineDetail>
+            <ItemRef name="Services">1</ItemRef>
+            <UnitPrice>150</UnitPrice>
+            <Qty>1</Qty>
+            <TaxCodeRef>NON</TaxCodeRef>
+          </SalesItemLineDetail>
+        </Line>
+        <CustomerRef name="Sunset Bakery">2</CustomerRef>
+        <TotalAmt>150.00</TotalAmt>
+        <Balance>150.00</Balance>
+        <RecurringInfo>
+          <Active>true</Active>
+          <RecurType>Automated</RecurType>
+          <Name>Monthly Support Invoice</Name>
+          <ScheduleInfo>
+            <StartDate>2026-05-01</StartDate>
+            <IntervalType>Monthly</IntervalType>
+            <NumInterval>1</NumInterval>
+            <DayOfMonth>1</DayOfMonth>
+          </ScheduleInfo>
+        </RecurringInfo>
+      </Invoice>
+    </RecurringTransaction>
+    <RecurringTransaction domain="QBO" sparse="false">
+      <Id>9002</Id>
+      <SyncToken>1</SyncToken>
+      <MetaData>
+        <CreateTime>2026-05-02T08:30:00-06:00</CreateTime>
+        <LastUpdatedTime>2026-05-03T08:30:00-06:00</LastUpdatedTime>
+      </MetaData>
+      <Bill domain="QBO" sparse="false">
+        <Id>202</Id>
+        <SyncToken>0</SyncToken>
+        <DocNumber>REC-BILL-1</DocNumber>
+        <TxnDate>2026-05-02</TxnDate>
+        <Line>
+          <Id>1</Id>
+          <Amount>75.00</Amount>
+          <DetailType>AccountBasedExpenseLineDetail</DetailType>
+          <AccountBasedExpenseLineDetail>
+            <AccountRef name="Subscriptions">42</AccountRef>
+            <BillableStatus>NotBillable</BillableStatus>
+            <TaxCodeRef>NON</TaxCodeRef>
+          </AccountBasedExpenseLineDetail>
+        </Line>
+        <VendorRef name="Great Statewide Bank">4</VendorRef>
+        <APAccountRef name="Accounts Payable">38</APAccountRef>
+        <TotalAmt>75.00</TotalAmt>
+        <RecurringInfo>
+          <Active>true</Active>
+          <RecurType>Reminder</RecurType>
+          <Name>Monthly Bank Fee</Name>
+        </RecurringInfo>
+      </Bill>
+    </RecurringTransaction>
+  </QueryResponse>
+</IntuitResponse>
